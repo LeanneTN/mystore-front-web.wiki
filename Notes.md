@@ -47,6 +47,33 @@ const MiniCssExtractPlugin = require("mini-css-extract-plugin");
           ]
       },
   plugins:[
-      new MiniCssExtractPlugin()
+      new MiniCssExtractPlugin({filename: 'css/[name].css'})
   ],
 ```
+
+## webpack对html的管理
+下载插件html-webpack-plugin并引入（与引入css的插件一样的方法）
+```
+new HtmlWebpackPlugin({
+            template : './src/view/index.html',  //where the html pages storing
+            filename : 'view/index.html',        //where to put the packed pages
+            inject : true,                       //css and js will be injected into pages
+            hash : true,                         //generate a hash code
+            chunks : ['util', 'index']           //inject util into index
+        })
+```
+
+##模块热替换
+使用模块热替换功能作为热部署方法，需要安装webpack-dev-server
+
+在webpack配置文件中加入
+```devServer: {
+        static : './dist'
+    }
+```
+
+在package.json文件中加入
+```
+"start": "webpack serve --open"
+```
+使用npm run start启动服务器

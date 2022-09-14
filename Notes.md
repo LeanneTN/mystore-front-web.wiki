@@ -79,3 +79,6 @@ new HtmlWebpackPlugin({
 使用npm run start启动服务器
 
 使用html-loader插件可以用来加载项目中的html
+
+## CSS reset
+重设浏览器样式，在早期浏览器兼容性不太好时需要先重新设置浏览器的样式再重新添加自己的样式

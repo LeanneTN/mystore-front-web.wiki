@@ -77,3 +77,5 @@ new HtmlWebpackPlugin({
 "start": "webpack serve --open"
 ```
 使用npm run start启动服务器
+
+使用html-loader插件可以用来加载项目中的html

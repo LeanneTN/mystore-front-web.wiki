@@ -7,7 +7,7 @@ Hogan是一个经典的js第三方组件，用于实现页面上的动态渲染�
 
 ## 使用demo
 在js页面中
-```
+```js
 let htmlTemplate = '<h1>{{test}}</h1>'
 
 let data = {test : 'abc'}
@@ -17,10 +17,10 @@ let template = Hogan.compile(htmlTemplate)
 let result = template.render(data);
 
 $('#aaa').html(result)
-```js
+```
 
 在对应的html页面中
-```
-<div id="aaa"></div>
 ```html
+<div id="aaa"></div>
+```
 
